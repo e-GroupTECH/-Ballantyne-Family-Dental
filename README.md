@@ -43,3 +43,9 @@ Then open `http://localhost:8080/`.
 - The appointment form is a front-end demo only (no backend wired up yet) — ready to connect to the clinic's real booking system (Flexbook, etc.) or a lead-capture endpoint.
 - Testimonials are placeholders in the same spirit as the reviews on the live site; swap in real, sourced reviews before shipping.
 - Social links in the header/footer are placeholders pending the clinic's actual profile URLs.
+
+---
+
+## Other concepts in this repo
+
+- [`newaco/`](newaco/) — Newaco Grupo SA (newacogrupo.com) redesign concept, PT/EN.
